@@ -18,7 +18,7 @@ A Python function to compute and add a new virtual column to a pandas DataFrame 
 4. Returns a brand new DataFrame with the added column (or an empty one if validation fails).
 
 ## Used technologies
-**Python:** Main language
-**Pandas:** Data manipulation & `.eval()`
-**re (Regex):** String validation
-**Pytest:** Unit testing
+* **Python:** Main language
+* **Pandas:** Data manipulation & `.eval()`
+* **re (Regex):** String validation
+* **Pytest:** Unit testing
